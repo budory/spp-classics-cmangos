@@ -832,7 +832,7 @@ set /a realm_version=4
 set /a logs_version=1
 set /a bots_version=28
 set /a website_db_version=7
-set /a core_version=51
+set /a core_version=52
 
 goto settings
 
@@ -859,7 +859,7 @@ set /a realm_version=4
 set /a logs_version=1
 set /a bots_version=27
 set /a website_db_version=5
-set /a core_version=44
+set /a core_version=45
 
 goto settings
 
@@ -886,7 +886,7 @@ set /a realm_version=4
 set /a logs_version=1
 set /a bots_version=18
 set /a website_db_version=6
-set /a core_version=27
+set /a core_version=28
 
 goto settings
 
